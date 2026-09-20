@@ -1,7 +1,7 @@
 {
   "name": "WhatsTee",
   "version": "0.0.3",
-  "description": "A Recruitee extension to chat with candidates via WhatsApp.",
+  "description": "Adds WhatsApp links to Recruitee candidate profiles, with support for Brazilian phone numbers.",
   "icons": {},
   "manifest_version": 3,
   "content_scripts": [
