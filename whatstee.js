@@ -56,7 +56,7 @@ function getPhones() {
 }
 
 function getCandidateId() {
-  const url = new URL(document.URL.replace(/\#+/g, ''))
+  const url = new URL(document.URL.replace(/#+/g, ''))
   const searchParams = new URLSearchParams(url.search)
   const candidateId = searchParams.get('candidate')
 
@@ -82,13 +82,10 @@ const validateCandidate = (oldCandidateId = undefined) => {
 
   if (oldCandidateId !== candidateId) {
     init()
-    return
   } else {
     setTimeout(() => {
       validateCandidate(candidateId)
-    }, 1000);
-
-    return
+    }, 1000)
   }
 }
 
