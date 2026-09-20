@@ -1,6 +1,6 @@
 {
   "name": "whatstee",
-  "version": "0.0.2",
+  "version": "0.0.3",
   "description": "A Recruitee extension to chat with candidates via WhatsApp.",
   "main": "whatstee.js",
   "scripts": {
