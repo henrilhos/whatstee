@@ -8,14 +8,14 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/castilh0s/recruitee-whatsapp-extension.git"
+    "url": "git+https://github.com/henrilhos/whatstee.git"
   },
   "author": "Henrique de Castilhos <henriquedecastilhos@gmail.com>",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/castilh0s/recruitee-whatsapp-extension/issues"
+    "url": "https://github.com/henrilhos/whatstee/issues"
   },
-  "homepage": "https://github.com/castilh0s/recruitee-whatsapp-extension#readme",
+  "homepage": "https://github.com/henrilhos/whatstee#readme",
   "devDependencies": {
     "eslint": "^8.57.1",
     "eslint-config-standard": "^17.1.0",
